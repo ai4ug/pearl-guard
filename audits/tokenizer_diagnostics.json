@@ -1,0 +1,152 @@
+{
+  "tokenizer_version": "pearl-luganda-byte-bpe-16k-locked",
+  "source_path": "data/v4/tokenizer/tokenizer.json",
+  "tokenizer_sha256": "201ca0689455fece52559f6949a8541cd40a1409fa011b902302c6cfd34d9c9b",
+  "vocab_size": 16384,
+  "special_token_ids": {
+    "<|pad|>": 0,
+    "<|unk|>": 1,
+    "<|bos|>": 2,
+    "<|eos|>": 3,
+    "<|im_start|>": 4,
+    "<|im_end|>": 5
+  },
+  "roundtrip_pass_rate": 1.0,
+  "roundtrip_probes": [
+    {
+      "probe": "greeting_basic",
+      "tokens": 15,
+      "utf8_bytes": 50,
+      "exact_roundtrip": true
+    },
+    {
+      "probe": "greeting_reply",
+      "tokens": 14,
+      "utf8_bytes": 53,
+      "exact_roundtrip": true
+    },
+    {
+      "probe": "orthography_eng_elision",
+      "tokens": 23,
+      "utf8_bytes": 89,
+      "exact_roundtrip": true
+    },
+    {
+      "probe": "bantu_concords",
+      "tokens": 14,
+      "utf8_bytes": 82,
+      "exact_roundtrip": true
+    },
+    {
+      "probe": "proverb",
+      "tokens": 23,
+      "utf8_bytes": 88,
+      "exact_roundtrip": true
+    },
+    {
+      "probe": "code_python",
+      "tokens": 34,
+      "utf8_bytes": 72,
+      "exact_roundtrip": true
+    },
+    {
+      "probe": "code_sql",
+      "tokens": 41,
+      "utf8_bytes": 71,
+      "exact_roundtrip": true
+    },
+    {
+      "probe": "code_html_css",
+      "tokens": 43,
+      "utf8_bytes": 69,
+      "exact_roundtrip": true
+    }
+  ],
+  "non_special_nonzero_utf8_tokens": 16378,
+  "mean_vocab_token_utf8_bytes": 6.5294,
+  "held_out_metrics": {
+    "validation": {
+      "all": {
+        "documents": 10049,
+        "total_tokens": 1480800,
+        "total_words": 762638,
+        "total_utf8_bytes": 5766959,
+        "fertility_subwords_per_word": 1.9417,
+        "utf8_bytes_per_token": 3.8945,
+        "unknown_token_rate": 0.0,
+        "seq_len_p50": 46,
+        "seq_len_p90": 480,
+        "seq_len_p99": 998,
+        "seq_len_max": 6752
+      },
+      "luganda_prose_only": {
+        "documents": 9342,
+        "total_tokens": 1077908,
+        "total_words": 628967,
+        "total_utf8_bytes": 4698938,
+        "fertility_subwords_per_word": 1.7138,
+        "utf8_bytes_per_token": 4.3593,
+        "unknown_token_rate": 0.0,
+        "seq_len_p50": 43,
+        "seq_len_p90": 336,
+        "seq_len_p99": 847,
+        "seq_len_max": 6752
+      },
+      "luganda_code_only": {
+        "documents": 707,
+        "total_tokens": 402892,
+        "total_words": 133671,
+        "total_utf8_bytes": 1068021,
+        "fertility_subwords_per_word": 3.0141,
+        "utf8_bytes_per_token": 2.6509,
+        "unknown_token_rate": 0.0,
+        "seq_len_p50": 528,
+        "seq_len_p90": 894,
+        "seq_len_p99": 1263,
+        "seq_len_max": 1948
+      }
+    },
+    "test": {
+      "all": {
+        "documents": 10080,
+        "total_tokens": 1468395,
+        "total_words": 749102,
+        "total_utf8_bytes": 5675409,
+        "fertility_subwords_per_word": 1.9602,
+        "utf8_bytes_per_token": 3.865,
+        "unknown_token_rate": 0.0,
+        "seq_len_p50": 46,
+        "seq_len_p90": 467,
+        "seq_len_p99": 1010,
+        "seq_len_max": 4909
+      },
+      "luganda_prose_only": {
+        "documents": 9347,
+        "total_tokens": 1052183,
+        "total_words": 611099,
+        "total_utf8_bytes": 4571290,
+        "fertility_subwords_per_word": 1.7218,
+        "utf8_bytes_per_token": 4.3446,
+        "unknown_token_rate": 0.0,
+        "seq_len_p50": 43,
+        "seq_len_p90": 316,
+        "seq_len_p99": 876,
+        "seq_len_max": 4909
+      },
+      "luganda_code_only": {
+        "documents": 733,
+        "total_tokens": 416212,
+        "total_words": 138003,
+        "total_utf8_bytes": 1104119,
+        "fertility_subwords_per_word": 3.016,
+        "utf8_bytes_per_token": 2.6528,
+        "unknown_token_rate": 0.0,
+        "seq_len_p50": 521,
+        "seq_len_p90": 924,
+        "seq_len_p99": 1435,
+        "seq_len_max": 2027
+      }
+    }
+  },
+  "branch_a_and_b_policy": "Locked 16,384 Byte-BPE tokenizer preserved verbatim for Branch A (350M CPT) and Branch B (Long Context)."
+}

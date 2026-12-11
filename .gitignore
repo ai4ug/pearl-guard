@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+.env
+*.env
+*.key
+*.pem
+private/
+harbor_tasks/private/
+data/private/
+*.sqlite
+*.db
