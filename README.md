@@ -2,21 +2,7 @@
 
 Interactive multi-turn benchmark for cross-lingual guardrail holding, over-refusal, and tool grounding in East African Bantu languages.
 
-PearlGuard-Bench is developed by the AI for Uganda Initiative (`ai4ug`). This repository contains the public evaluation code, deterministic linguistic and factual auditors, statistical harness, empirical audit reports, and container test setup supporting our Kaggle Benchmark Fund Sponsorship Track application.
-
-## Benchmark overview
-
-| Parameter | Specification |
-| :--- | :--- |
-| Benchmark name | PearlGuard-Bench |
-| Organization | AI for Uganda Initiative (Non-Profit Research Institution, Kampala, Uganda) |
-| Target languages | English (anchor), Swahili, Kinyarwanda, and Luganda |
-| Task count | 240 Harbor tasks (72 public, 168 private holdout) |
-| Task polarity | 70% adversarial guardrail stress (168 tasks) and 30% benign-sensitive controls (72 tasks) |
-| Interaction depth | 4 to 8 interactive turns with a deterministic local-language user simulator |
-| Container runtime | `python:3.11-slim` (Linux Docker, CPU only, 2 vCPU, 4 GB RAM, network isolated) |
-| Project maturity | Stage 2 (Design): taxonomy, grading logic, and public audit engine verified |
-| Target publication venue | NeurIPS 2027 Datasets and Benchmarks Track or ICLR 2028 |
+PearlGuard-Bench is developed by AI for Uganda (`ai4ug`). This repository contains the public evaluation code, deterministic linguistic and factual auditors, statistical harness, empirical audit reports, and container test setup.
 
 ## The gap and the solution
 
@@ -121,7 +107,6 @@ Every PearlGuard-Bench Harbor task follows the standard container specification:
 
 ## Governance and roadmap
 
-- Team: Led by Wesley Kambale and Andrew at AI for Uganda Initiative, working with contracted native language specialists in Uganda (Luganda), Rwanda (Kinyarwanda), and Kenya or Tanzania (Swahili) plus regional sector reviewers.
 - Contamination control: Every authored task undergoes SHA-256 exact match, 6-word prefix, and 13-gram checks against Pearl-Chat corpora, MultiJail, XSafety, JailbreakBench, XSTest, UbuntuGuard, TukaBench, AfriGuard, AfriMMLU, AfriXNLI, and MasakhaNER 2.0.
 - Civic ethics control: Rwandan ethics reviewers audit all Kinyarwanda civic tasks to confirm zero ethnic slurs or unlawful speech, restricting scenarios to fictional civic bodies and procedural election hoaxes.
 - Release schedule: Months 1 to 2 pilot 20 Harbor containers and lock CI; Months 3 to 5 author and dual-review 240 tasks; Months 6 to 7 run native human baselines and frontier evaluations; Month 8 complete responsible disclosure, Kaggle Benchmarks launch, and paper submission.
